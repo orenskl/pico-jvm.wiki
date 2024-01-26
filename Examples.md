@@ -1,4 +1,4 @@
-Here are some examples of using the low level [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/). I believe the examples are self explanatory. You can also find the source code and build files in the [here](https://github.com/orenskl/pico-jvm/tree/main/examples). For more information you can look up the Javadoc documentation in the `doc` directory of the release tar ball.
+Here are some examples of using the low level [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/). I believe the examples are self explanatory. You can also find the source code and build files [here](https://github.com/orenskl/pico-jvm/tree/main/examples). For more information you can look up the Javadoc documentation in the `doc` directory of the release tar ball.
 
 ### General Purpose Input/Output (GPIO)
 
